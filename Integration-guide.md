@@ -1,4 +1,4 @@
-Welcome to the Postie Integration wiki!
+Welcome to the Postie Integration guide!
 
 <details>
   <summary>[JavaScript] Node.js integration</summary>
